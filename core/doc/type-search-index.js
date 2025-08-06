@@ -1,1 +1,0 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ac.uk.reading.lindenmayer3d","l":"Lindenmayer"},{"p":"ac.uk.reading.lindenmayer3d","l":"LTurtle"}];updateSearchResults();
